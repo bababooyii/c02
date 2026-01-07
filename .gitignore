@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# c02 Reports
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
